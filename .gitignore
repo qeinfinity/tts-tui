@@ -1,0 +1,12 @@
+.venv/
+output.wav
+*.wav
+*.mp3
+*.m4a
+*.aiff
+*.aif
+*.caf
+*.tmp
+*.log
+*.cache
+__pycache__/
